@@ -6,7 +6,7 @@ A Power BI leadership dashboard developed during the Codebasics Virtual Internsh
 
 ## Project resources
 
-- [Interactive Power BI report (authorized sign-in)](https://app.powerbi.com/groups/me/reports/be4f551f-d963-4873-82a7-2be1efc2c968)
+- [Interactive Power BI dashboard (public)](https://app.powerbi.com/view?r=eyJrIjoiMTljZjI3M2MtMGM0Zi00OWM3LWI5ZmMtNjc5NmFmOTlkNzU3IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
 - [Stakeholder presentation](Stakeholder-Presentation.pptx)
 - [DAX metrics workbook](DAX-Metrics.xlsx)
 - [Dashboard user guide](Dashboard-User-Guide.pptx)
