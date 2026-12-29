@@ -1,0 +1,9 @@
+*.pbix
+*.pbip
+*.csv
+*.xlsx
+*.parquet
+*.db
+*.sqlite
+**/SemanticModel/
+**/data/
