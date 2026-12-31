@@ -11,7 +11,7 @@ A Power BI leadership dashboard developed during the Codebasics Virtual Internsh
 - [DAX metrics workbook](DAX-Metrics.xlsx)
 - [Dashboard user guide](Dashboard-User-Guide.pptx)
 - [Codebasics portfolio](https://codebasics.io/portfolio/Narmatha-Annadurai)
-- Presentation recording: to be added after recording.
+- [Stakeholder presentation recording (Google Drive)](https://drive.google.com/file/d/1LvlPx_UEAGg-axOmn2HDJAMdAUh5b_VU/view?usp=sharing)
 
 ## Business objectives
 
